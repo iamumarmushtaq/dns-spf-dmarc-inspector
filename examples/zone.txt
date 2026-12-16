@@ -1,0 +1,17 @@
+;; TXT records exported from the example.com and example.org zones (RFC 2606 names, RFC 5737 IPs)
+;; format: <name> [ttl] [IN] TXT "chunk" "chunk" ...   (chunks are joined, like DNS does)
+
+example.com.                    3600 IN TXT "v=spf1 a mx ptr ip4:198.51.100.0/24 include:_spf.example.net include:spf.mailer.example ~all"
+example.com.                    3600 IN TXT "google-site-verification=3b1f0c9e7d2a"
+_dmarc.example.com.             3600 IN TXT "v=DMARC1; p=none; rua=mailto:dmarc@example.com; ruf=mailto:forensics@reports.example.net; fo=1"
+s2025._domainkey.example.com.   3600 IN TXT "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz1YVcOaECN+LTTGBQ8ylUVZ3sO2qG8OuxNVpd08ppHM7UOkC2hKFfhj8PCe8ot1MvdutFKt9Bb/ed/TPUv4Qg/HFNx13x28jvT8+nGVS1CJuRnDOTPX4PoGEEwBQSEMx5YOHOIoNI+baR3ONz3iRblsYB3oSjXxe5/JWgV47xAjlF27xigTol+Q415g9" "/kPd5MgH5IhsLXW1k/EDn0b2b4COT4e6l6wxJ6ZsZlMm9fTK2ddTLwVtNKBsep04UqapBmkHW/jYzIjAMHgNGFxkDqrolQdJMKtLy3Q8Z7CGTaSQJX2n0eU9X4abR/Qf547WXoCT0hNvtkC7ksbEf80SAwIDAQAB"
+legacy._domainkey.example.com.  3600 IN TXT "v=DKIM1; k=rsa; t=y; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC/9hZPJ27fdn7SBsbKHvIsszLjNPuKnweE/2YOmhiMGnzzTAqHIM13NQLGq/FBwzikVVs3VTloG5NIA4acdnl0AtXarVlhqouFDCJcNGv7IaGk7ZGsc8yPJsFLZuKjRCKAMjy9I9KqFV7ytA1S+7j4NaLikhd86PZ8GxgBaH0zHwIDAQAB"
+old2019._domainkey.example.com. 3600 IN TXT "v=DKIM1; k=rsa; p="
+
+_spf.example.net.               3600 IN TXT "v=spf1 ip4:192.0.2.0/25 ip6:2001:db8:10::/48 include:_spf2.example.net -all"
+_spf2.example.net.              3600 IN TXT "v=spf1 ip4:203.0.113.64/26 -all"
+
+example.org.                    3600 IN TXT "v=spf1 ip4:203.0.113.10 include:_spf.example.net -all"
+_dmarc.example.org.             3600 IN TXT "v=DMARC1; p=reject; sp=reject; adkim=s; aspf=s; rua=mailto:dmarc-agg@example.org"
+mail._domainkey.example.org.    3600 IN TXT "v=DKIM1; k=ed25519; p=Ufe4kjBr7UEQIPAt61hlXL86mrrBoUhAoDIKZC90FZk="
+rsa._domainkey.example.org.     3600 IN TXT "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAz1YVcOaECN+LTTGBQ8ylUVZ3sO2qG8OuxNVpd08ppHM7UOkC2hKFfhj8PCe8ot1MvdutFKt9Bb/ed/TPUv4Qg/HFNx13x28jvT8+nGVS1CJuRnDOTPX4PoGEEwBQSEMx5YOHOIoNI+baR3ONz3iRblsYB3oSjXxe5/JWgV47xAjlF27xigTol+Q415g9" "/kPd5MgH5IhsLXW1k/EDn0b2b4COT4e6l6wxJ6ZsZlMm9fTK2ddTLwVtNKBsep04UqapBmkHW/jYzIjAMHgNGFxkDqrolQdJMKtLy3Q8Z7CGTaSQJX2n0eU9X4abR/Qf547WXoCT0hNvtkC7ksbEf80SAwIDAQAB"

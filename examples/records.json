@@ -1,0 +1,12 @@
+{
+  "domain": "example.net",
+  "spf": [
+    "v=spf1 include:_spf.example.com ip4:10.0.0.0/8 mx:mail.example.net/24 ptr exists:%{i}.bl.example.net +all",
+    "v=spf1 -all"
+  ],
+  "dmarc": "p=quarantine; v=DMARC1; pct=25; rua=dmarc@example.net; adkim=x",
+  "dkim": {
+    "default": "v=DKIM1; k=rsa; h=sha1; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC/9hZPJ27fdn7SBsbKHvIsszLjNPuKnweE/2YOmhiMGnzzTAqHIM13NQLGq/FBwzikVVs3VTloG5NIA4acdnl0AtXarVlhqouFDCJcNGv7IaGk7ZGsc8yPJsFLZuKjRCKAMjy9I9KqFV7ytA1S+7j4NaLikhd86PZ8GxgBaH0zHwIDAQAB",
+    "broken": "v=DKIM1; k=dsa; p=not*base64"
+  }
+}

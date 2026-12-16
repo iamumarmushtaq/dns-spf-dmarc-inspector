@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dns-spf-dmarc-inspector"
+version = "0.1.0"
+description = "Grade a domain's SPF, DKIM and DMARC records offline, from a zone-style or JSON file."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["spf", "dmarc", "dkim", "email-security", "dns"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/dns-spf-dmarc-inspector"
+
+[project.scripts]
+dns-spf-dmarc-inspector = "dns_spf_dmarc_inspector:main"
+
+[tool.setuptools]
+py-modules = ["dns_spf_dmarc_inspector"]
