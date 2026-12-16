@@ -109,10 +109,6 @@ python3 -m unittest discover -s tests -v
 
 CI runs the tests on Python 3.10 to 3.13, and an OpenSSF Scorecard workflow checks the repo's supply-chain hygiene every week.
 
-## How this was made
-
-The initial scaffold was written with AI assistance. I reviewed the code, ran the tests and checked the sample output above by hand before publishing.
-
 ## License
 
 [MIT](LICENSE) © 2026 Umar Mushtaq
